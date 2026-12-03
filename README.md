@@ -1,21 +1,28 @@
 # SEI LÁ 🎲
 
-Você não sabe o que procura. A gente também não.
+> Você não sabe o que procura. A gente também não.
 
-Um site de descobertas inesperadas, desafios, joguinhos e surpresas.
+Um site de experiências inesperadas: desafios, previsões absurdas, curiosidades, minijogos e mensagens secretas. Clique em **SEI LÁ, VAI!** e descubra.
 
-## Desenvolvimento
+## Desenvolver
+
+Requer Node.js 18+.
 
 ```bash
 npm install
 npm run dev
+npm run build
 ```
 
-## Cloudflare Pages
+## Deploy no Cloudflare Pages
 
-- Framework: **Vite**
-- Build command: `npm run build`
-- Output directory: `dist`
-- Branch: `main`
+Conecte o GitHub `VNSANTS/Sei-la` no Cloudflare Pages e use:
 
-Feito com React, TypeScript e CSS. Sem backend e sem custos obrigatórios.
+| Configuração | Valor |
+| --- | --- |
+| Branch de produção | `main` |
+| Framework | Vite |
+| Comando de build | `npm run build` |
+| Diretório de saída | `dist` |
+
+Não exige banco de dados ou variáveis de ambiente.
