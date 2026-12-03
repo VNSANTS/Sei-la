@@ -26,3 +26,7 @@ Conecte o GitHub `VNSANTS/Sei-la` no Cloudflare Pages e use:
 | Diretório de saída | `dist` |
 
 Não exige banco de dados ou variáveis de ambiente.
+
+## Estado
+
+Versão inicial interativa. A cada push na branch `main`, o Cloudflare Pages tenta publicar automaticamente.
